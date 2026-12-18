@@ -2,7 +2,7 @@
 
 Experienced office manager with a focus on improving efficiency by embracing technology.
 
-**Links:** [LinkedIn] • [Role-targeted résumés](https://github.com/skyzyx/resume-jessika-parman/blob/master/resumes/#readme) • **Format:** [Web](https://github.com/skyzyx/resume-jessika-parman/blob/master/resumes/jessika-parman-construction-office-manager.md) • [PDF](https://github.com/skyzyx/resume-jessika-parman/raw/master/resumes/jessika-parman-construction-office-manager.pdf) • [Word](https://github.com/skyzyx/resume-jessika-parman/raw/master/resumes/jessika-parman-construction-office-manager.docx)
+**Links:** [LinkedIn] • **Format:** [Web](https://github.com/skyzyx/resume-jessika-parman/blob/master/resumes/jessika-parman-construction-office-manager.md) • [PDF](https://github.com/skyzyx/resume-jessika-parman/raw/master/resumes/jessika-parman-construction-office-manager.pdf) • [Word](https://github.com/skyzyx/resume-jessika-parman/raw/master/resumes/jessika-parman-construction-office-manager.docx)
 
 ## Summary
 
@@ -92,15 +92,7 @@ Office manager with diverse experience spanning construction, flooring, and synt
 
 ### Older roles, side projects
 
-See “[Previous experience, side projects](https://github.com/skyzyx/resume-jessika-parman/blob/master/jessika-parman-previously.md)” for additional details.
-
-* Jessika Parman Design Studio — Owner (2016–Present)
-* Red Moon Resale — Owner (May 2021–Present)
-* [Thermo Tech Coatings](http://www.thermotechcoatings.com) — Office Manager (November 2018–January 2019)
-* [Synthetic Turf Northwest](https://www.syntheticturfnorthwest.com) — Office Manager (February 2017–November 2018)
-* [A Better Handyman](https://www.abetterhandyman.org) — Office Manager (December 2016–February 2017)
-* Blazing Gypsy Boutique — Owner (July 2016–January 2019)
-* [Floor Connection](http://floorconnection.com) — Warehouse Manager, Project Manager, Office Manager (April 2012–July 2016)
+Additional positions and experience can be provided upon request.
 
     
 
